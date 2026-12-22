@@ -1,4 +1,4 @@
 # robots.txt - الموقع أبو رضوان
 User-agent: *
 Allow: /
-Sitemap: https://example.com/sitemap.xml
+Sitemap: https://abu-radwan.netlify.app/sitemap.xml
